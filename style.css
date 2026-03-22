@@ -1,0 +1,128 @@
+body {
+  margin:0;
+  overflow:hidden;
+  background:black;
+  font-family:Arial;
+}
+
+/* ⭐ النجوم */
+#stars {
+  position:fixed;
+}
+
+/* 🔘 زرار البداية */
+#startBtn {
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  padding:12px 20px;
+  font-size:14px;
+  border:none;
+  border-radius:25px;
+  background:linear-gradient(45deg,hotpink,purple);
+  color:white;
+  cursor:pointer;
+  box-shadow:0 0 25px hotpink;
+  animation:pulse 2s infinite;
+}
+
+@keyframes birthdayText {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+
+  40% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+
+  60% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 🎬 شاشة النص */
+#screen {
+  position:absolute;
+  width:100%;
+  height:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:3.5rem;
+  color:hotpink;
+  opacity:0;
+  transition:1.2s;
+  text-shadow:0 0 30px hotpink;
+}
+
+.show {
+  opacity:1;
+}
+
+/* 💬 بوكس الكلام */
+#loveBox {
+  position:absolute;
+  top:8%;
+  left:50%;
+  transform:translateX(-50%);
+  width:85%;
+  max-width:350px;
+  padding:15px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border:1px solid hotpink;
+  color:white;
+  font-size:15px;
+  box-shadow:0 0 25px hotpink;
+}
+
+/* 💃 GIF في النص */
+#danceGif {
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  width:200px;
+}
+
+/* 📸 الصور */
+#gallery {
+  position:absolute;
+  width:100%;
+  height:100%;
+}
+
+.photo {
+  position:absolute;
+  width:85px;
+  height:85px;
+  border-radius:14px;
+  object-fit:cover;
+  box-shadow:0 0 20px hotpink;
+  transition:1.5s;
+}
+
+/* ❤️ نبض */
+@keyframes beat {
+  0%{transform:scale(1);}
+  50%{transform:scale(1.12);}
+  100%{transform:scale(1);}
+}
+
+.heartBeat {
+  animation:beat 1s infinite;
+}
+
+.hidden {
+  display:none;
+}
